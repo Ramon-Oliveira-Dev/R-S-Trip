@@ -1,0 +1,6 @@
+{
+  "name": "R&S Trip",
+  "description": "AI-powered travel itinerary manager and shared memory album for couples.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

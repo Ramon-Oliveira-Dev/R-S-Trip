@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+}
+
+body {
+  @apply bg-slate-950 text-white font-sans antialiased overflow-x-hidden;
+}
+
+/* Custom animation for background glowing orbs */
+@keyframes blob {
+  0% { transform: translate(0px, 0px) scale(1); }
+  33% { transform: translate(30px, -50px) scale(1.1); }
+  66% { transform: translate(-20px, 20px) scale(0.9); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
+
+.animate-blob {
+  animation: blob 15s infinite alternate ease-in-out;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+.glass-panel {
+  @apply bg-white/[0.03] backdrop-blur-xl border border-white/10 shadow-[0_8px_32px_0_rgba(0,0,0,0.5)];
+}
+
+.glass-panel-hover {
+  @apply hover:bg-white/[0.06] hover:border-white/20 hover:shadow-[0_12px_40px_0_rgba(168,85,247,0.25)] transition-all duration-500 ease-out;
+}
+
+/* Google Maps Autocomplete Dropdown Dark Mode Styles */
+.pac-container {
+  @apply bg-slate-900 border border-white/10 rounded-xl shadow-xl shadow-black/50 overflow-hidden font-sans mt-2;
+  z-index: 99999 !important;
+}
+
+.pac-item {
+  @apply border-t border-white/5 py-3 px-4 transition-colors hover:bg-white/5 cursor-pointer text-slate-300;
+}
+
+.pac-item-query {
+  @apply text-white font-medium pr-1;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
